@@ -1,0 +1,12 @@
+MODO OFFLINE (opcional)
+Por defecto LectIA descarga las librerías desde internet la primera vez y las guarda en caché.
+Para tenerlas locales ejecuta "descargar-libs.bat" (Windows) o "descargar-libs.sh" (Mac/Linux) en esta carpeta.
+Archivos: pdf.min.js, pdf.worker.min.js, mammoth.browser.min.js, jspdf.umd.min.js, tesseract.min.js
+
+OCR (PDF escaneados o en foto): usa Tesseract.js. El motor y los idiomas (español/inglés) se descargan
+la primera vez que se abre un PDF escaneado (requiere internet) y luego quedan en caché del navegador.
+
+DICCIONARIO
+Funciona offline con ~2200 palabras inglés→español (con formas verbales y plurales).
+Con internet añade traducción, definiciones y fonética (MyMemory, dictionaryapi.dev y Wiktionary);
+lo consultado queda guardado para verlo después sin conexión.
