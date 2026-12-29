@@ -1,0 +1,181 @@
+LECTIA — INSTALACIÓN PASO A PASO
+================================
+LectIA es una app web instalable (PWA). El archivo principal es index.html.
+No se puede generar un APK/EXE desde este paquete, pero se instala como app en 2 minutos:
+
+OPCIÓN 1 · PC o Android (Chrome / Edge)  — recomendada
+  1. Sube TODA esta carpeta (LectIA) a un hosting HTTPS gratuito:
+       · Netlify:  app.netlify.com/drop  → arrastra la carpeta → te da una URL https.
+       · o GitHub Pages / Cloudflare Pages.
+  2. Abre esa URL en Chrome o Edge.
+  3. Pulsa el botón "📲 Instalar" de la barra superior (o menú ⋮ → "Instalar aplicación").
+  4. Se crea el icono de LectIA en tu escritorio / pantalla de inicio y abre como app propia.
+
+OPCIÓN 2 · iPhone / iPad (Safari)
+  1. Abre la URL https en Safari → botón Compartir → "Añadir a pantalla de inicio".
+
+OPCIÓN 3 · Convertir a APK de Android
+  1. Con la URL https de la Opción 1, entra a https://www.pwabuilder.com
+  2. Pega la URL → "Package for stores" → Android → descarga el APK/AAB.
+
+OPCIÓN 4 · Solo probar en tu PC (sin instalar)
+  Abre index.html con doble clic en Chrome/Edge. Funciona todo, pero sin botón "Instalar".
+  (Para instalar como app el navegador exige https o localhost.)
+
+Notas
+  · La primera vez necesita internet (descarga pdf.js, mammoth, jsPDF y el motor OCR). Luego queda en caché.
+  · Para tener las librerías locales ejecuta libs/descargar-libs.bat (o .sh).
+  · Tus resaltados, parafraseos, resúmenes, organizadores y resultados IA se guardan en tu navegador.
+
+--- CENTRO DE ESTUDIOS IA (🧠) ---
+Botón 🧠 en la barra (también en pantalla completa). Panel lateral/inferior que no tapa el libro.
+Cuadernos por libro, fuentes, chat con citas, mapa mental editable, audio, video (.webm real, sin voz),
+guía, cuestionario (3 niveles), flashcards (repaso espaciado), notas (teclado/lápiz) y progreso.
+Todo se guarda en IndexedDB y está aislado por libro. Funciones con Internet (Wikipedia/Crossref, IA opcional con
+clave Gemini propia) avisan si no hay conexión y nunca inventan resultados.
+
+--- VOCES EN LA NUBE (Adam Multilingual y otras) ---
+En 🔊 › ➕ Añadir voz › ☁ Voces en la nube (o en 🧠 › Lector de voz) escribe TU clave de Azure Speech
+(gratis hasta 500 000 caracteres/mes) para activar Adam Multilingual, Álvaro, Alex (Perú), etc.
+La clave se guarda solo en tu dispositivo. Funciona en lectura general, resumen en audio, lector de voz y video con narración.
+
+--- NOVEDADES (versión 11) ---
+· 💾 «Aquí está tu trabajo guardado»: en cada función y en 🧠 › Mi trabajo guardado. Muestra fecha y hora, libro, autor y dónde se guarda
+  (en la memoria interna de este dispositivo, solo para ese libro). Se puede abrir, EDITAR y descargar en PDF, Word, TXT, HTML o MD.
+· Descargas reforzadas: si el navegador no deja descargar, aparece un aviso con «Descargar de nuevo», «Abrir» y «Compartir/Guardar».
+· ☑ Elegir párrafos ya NO cierra la herramienta: el panel se oculta un momento, vuelve con tu selección y solo genera al pulsar Generar.
+· Voces: 21 masculinas graves + 3 «🎭 Anónimo» + 13 femeninas (Azure, con tu clave gratuita) y tono Natural / Grave / Muy grave que
+  también baja el tono de las voces del dispositivo.
+· 🎥 Video: botón GENERAR VIDEO, narración grabada con voz de la nube, o «Video mudo con subtítulos»; guion y diapositivas editables;
+  imágenes animadas (IA), fotos reales (Wikimedia, con crédito), realistas (IA) o sin imágenes.
+· 🎨 Organizadores con imágenes animadas/reales a elección.
+· 🃏 Tarjetas: preguntas de posgrado (descriptiva, argumentativa, inferencial, analítica, crítica…), respuesta + enviar,
+  calificación estricta contra el texto del libro hasta que la respuesta quede correcta.
+· ✍ ALTA REDACCIÓN: libro arriba, «Mi ensayo» y «Mi Maestro IA» abajo, con divisores que se arrastran, recuerda tu distribución.
+
+==== NOVEDADES v12 ====
+- ✏/🖍 Resaltado continuo por intervalo (toca primera y última palabra) con cartita de tipo de idea; se guarda en la app y hay 📚 Repaso. Igual en el ícono de parafrasear.
+- 🤖 Asistente IA rehecho: mapa mental profesional (ideas de máx. 5 palabras; Definición/Sustento/Ejemplo/Causa/Dato en colores), resumen de posgrado, cuadro sinóptico, esquema, línea de tiempo. Descarga PDF/Word/PNG/SVG/TXT sin Internet. 📁 Mi carpeta: guarda todo sin límite (este libro / todos los libros).
+- Voces de Microsoft (Clipchamp) ya aparecen en las listas; la clave gratuita se pide UNA sola vez al usarlas (Microsoft la exige; en Edge hay voces Natural sin clave).
+- 🎥 Video: formato Conversación (personajes de tu lectura + moderadora, retratos dibujados o en línea).
+- 🃏 Preguntas de posgrado: % de acierto, segundo intento y respuesta correcta en ensayo argumentativo.
+- 🎓 Asesor: análisis automático al cargar el libro (tipo de texto, estrategia, método, técnica, ensayo posible y cómo hacerlo).
+- 🧠 Centro: «Lente de posgrado» en cada herramienta.
+
+==== v13 ====
+- Nuevo motor de análisis (mapa mental, organizadores/infografías, 🤖, resumen en audio y en video): detecta la IDEA CENTRAL del rango (suele estar al inicio), agrupa el texto en bloques tipo párrafo, usa una idea COMPLETA por bloque (sin frases cortadas) y la ramifica en Definición/Sustento/Ejemplo/Causa/Dato/Matiz hasta 4-5 niveles.
+- Mapa mental: el campo «Idea central» queda vacío = automático.
+- 🤖: casilla opcional «Reorganizar con IA (Gemini)» (clave + Internet).
+
+==== v14 ====
+- Idea central: si el rango empieza con un capítulo/título, ese es el centro; si no, se analiza el rango.
+- Mano guía nueva (índice realista, pulgar pegado, posición inicial abajo), sin rebote, velocidad constante a cualquier PPM, botones − / + de PPM.
+- Pellizco con dos dedos (o Ctrl+rueda) para ampliar el texto.
+- Nuevos estilos: mapa «EdrawMax», infografía en ruta A–E, panel idea | sustento.
+
+=== v15 ===
+- ALTA REDACCIÓN: ya no ofrece resumen en audio ni en video (se ocultan y se bloquean mientras está abierta).
+- Mapa mental del panel 🤖: botón "✏ Editar / escribir en el mapa" (texto, ideas hijas, quitar, colores, iconos, mover) con PDF/Word/PNG desde el editor.
+- Descargas a prueba de fallos: si el dispositivo no puede dibujar la imagen, se descarga el esquema en texto en vez de quedarse mudo.
+- Manos: 6 manos de tus imágenes sin fondo + el icono. Ajustes de la mano > "Elegir mano". Se recuerda la elección.
+- Movimiento de la mano: desplazamiento continuo a la velocidad del PPM elegido (sin saltos ni temblor).
+- IA externa opcional (⚙): Gemini, ChatGPT (OpenAI) o Claude con tu propia clave; casilla en el mapa del Centro y en el panel 🤖.
+
+=== v16 ===
+- Redacción pulida en resúmenes, mapas, organizadores y guion del video (sin palabras colgantes ni conectores huérfanos, guiones de fin de línea unidos, puntuación y espacios).
+- Libro completo: idea central = título del libro (metadatos del PDF o nombre del archivo) y ideas secundarias = capítulos. Si el rango empieza en un capítulo, la idea central es el título de ese capítulo.
+- Imágenes de Internet sin repetir y con estilos variados (3D, vectorial, acuarela, isométrico, collage, foto); organizadores con hasta 6 imágenes distintas; galería en los mapas mentales.
+- Video: personajes con aspecto 3D (luz, volumen, parpadeo, boca que se mueve al hablar).
+- 🎙 Cargar voces (ícono nuevo junto a 🔊 y en el video): voces del dispositivo, Azure/ElevenLabs por nombre o ID y cualquier servidor compatible con OpenAI TTS.
+
+== v17 ==
+- Se eliminó «All rights reserved», avisos legales y de copyright (art. 270, preceptiva autorización, ISBN, etc.) de guías, vocabulario y preguntas.
+- 🎓 Análisis de este libro nivel doctoral (tipo de texto, nivel cognitivo, esencia, objetivo del autor, capítulos, hermenéutica/fenomenología, estrategias). Con IA externa si hay clave (⚙); sin ella, análisis local.
+- IA externa: ChatGPT, Gemini, Claude, DeepSeek y Qwen, con rol de catedrático (frío, objetivo, riguroso). Casilla «🤖 IA externa» en mapa, organizador, audio, video y guía.
+- 📖 Guía de estudio a color, con preguntas de alta demanda (analíticas, comparativas, críticas, argumentativas), cuadro de respuesta, revisión sin adulación y «Mejorar y volver a revisar».
+- 🗣 Debate de figuras históricas (requiere IA e Internet). Tarjetas coloridas.
+- Exportación de organizadores en horizontal a página completa; si es extenso se divide en dos hojas sin cortar nodos (PDF y Word).
+
+== v18 (Galaxy Tab S7+) ==
+- Voces: se quitaron las voces de nube y las que piden clave de las listas. Nuevas voces de LOCUTOR masculino («🎙 Locutor de noticiero, radial grave, narrador de documental, deportivo, trailer…»). Son la voz real de la tablet con tono y ritmo de locutor; aparecen primero en «Cargar voces».
+- Para más voces masculinas reales: Ajustes › Administración general › Salida de texto a voz › motor de Google › Instalar datos de voz (español) y elegir voces masculinas.
+- Carga del libro más rápida: lectura de páginas por adelantado y OCR a menor resolución.
+
+== v19 ==
+- 18 voces de LOCUTOR masculino (Carlos, Andrés, Roberto, Fernando, Miguel, Héctor, Javier, Don Ernesto, Raúl, Tomás, noticiero, radial, documental, deportivo, trailer…) en lectura, audio y video. Usan la voz real de la tablet con otro tono y ritmo.
+- La mano cambia de color al elegir un color de la paleta (botón «Color original» para volver).
+- Mano sincronizada con la voz: sigue la palabra que se pronuncia.
+- Descargas (PDF/Word/PNG) en alta resolución (hasta ~5600 px y JPEG 97 %).
+- IA: protocolo de posgrado por función, nuevas etiquetas (Tesis, Objeción, Implicación, Método) e «Instrucciones permanentes» (⚙ IA).
+- 🗣 Debate de figuras → «Convertir en video animado».
+
+== v20 ==
+- 🎓 Asesor: ahora indica el PROPÓSITO del texto (qué busca el autor), PARA QUÉ debe leerlo el lector y la ESENCIA/idea principal con su sustentación (también en la tarjeta automática al cargar el libro). Con IA externa se profundiza.
+- Descarga de mapas: si el mapa es extenso se parte en DOS HOJAS horizontales por ramas (la idea central se repite en ambas), sin cortar nodos, y el texto sale grande y nítido (~600 ppp).
+
+== v21 ==
+- El PDF del mapa mental sale en UNA sola hoja horizontal a página completa (alta resolución).
+- El resaltado/sombreado y el cursor siguen exactamente la punta de la mano: ya no se adelanta el resaltado.
+
+== v22 ==
+- Todos los organizadores (mapa mental, infografía, cuadro sinóptico, resumen, audio, video…) ahora se arman por ESTRUCTURA DEL LIBRO: título → Introducción → cada capítulo → Conclusiones, con 3-8 ideas centrales por sección y su SUSTENTO (definición, dato, ejemplo, causa, matiz) con página.
+- Nuevos organizadores a color: 🕸 Mapa conceptual, 📑 Esquema numerado, ⚖ Mapa argumentativo (además de infografía, sinóptico, resumen, línea de tiempo, comparativo).
+- Cada función del Centro tiene su propia «IA» (especialista) con instrucciones propias; se muestra arriba de cada herramienta. Con IA externa, cada una usa su protocolo.
+- 🎓 Asesor: botón «Análisis integral · 19 fases» (por bloques, con etiquetas EXPLÍCITO/INFERENCIA/INTERPRETACIÓN/NO DETERMINABLE). Requiere IA externa.
+- 🗣 Debate: sin IA externa se arma con las «voces del libro» (solo frases del texto); con IA, figuras históricas. Botón «Convertir en video animado» usa el motor de video de la app.
+
+v23 — Prompt maestro del Centro de Estudios IA
+- Rango (todo el libro / páginas / INTERVALO DE PALABRAS) decide QUÉ se analiza; Nivel de síntesis 10–100% (independiente) decide cuánto se conserva.
+- Panel de estado: contenido seleccionado / analizado / nivel / producto. Intervalos inválidos se rechazan con aviso.
+- Mapas grandes: se jerarquizan (recorte de apoyos) para mantenerlos en una sola hoja.
+- PDF: selector de hoja Auto/A4/A3/A2/A1/A0 (horizontal, una sola hoja); «Paginado» = A4 vertical. Descargas extra: JPG y SVG.
+- Límites: IA y voces probadas solo con simulaciones; no probado en tablet real.
+
+v24 — Transcripción IA y plataforma de conocimiento
+- Nuevo ícono 🎙 Transcripción IA: grabar (micrófono + dictado en vivo del navegador), cargar audio (MP3/WAV/M4A/AAC…), pegar texto.
+  Transcribir ARCHIVOS requiere Gemini u OpenAI (⚙ IA externa) con Internet; sin eso se dice y se puede escribir/pegar el texto.
+  Editor por párrafos con minuto (⏱ salta al audio), hablantes renombrables (los separa solo la IA remota), marcadores ⭐, versiones (Original/Editada, restaurables).
+  Resumen, ideas, conceptos, definiciones, conclusiones, preguntas, datos, capítulos editables e insights: extracción local de frases del texto, enlazadas a su minuto.
+  Pregunta a esta transcripción (cita fragmentos con minuto; sin IA no redacta respuestas). Exporta TXT/Word y envía al Centro (mapa, organizadores, cuestionario, tarjetas, guía, Alta Redacción) o como fuente del cuaderno.
+- Centro: 👁 Ojeada inteligente (progreso real páginas x/N, informe bloqueado hasta terminar, etiquetas explícito/inferido/no determinable),
+  ⚡ Acciones y agente (acciones personalizadas guardables), 🗃 Mi conocimiento. Motor de contexto y router de IA (local/remoto) internos.
+- Límites: no hay modelo de voz local para archivos; sin identificación automática de hablantes en local; no probado en tablet real.
+
+v25 — Transcripción: no perder lo hablado
+- El dictado en vivo ya no descarta la frase en curso cuando el navegador reinicia el reconocedor; el reinicio es inmediato y se cuenta en pantalla.
+- Al detener, si hay Gemini/OpenAI y Internet, se transcribe AUTOMÁTICAMENTE toda la grabación (sin omisiones); el dictado en vivo queda en Versiones.
+- Botón «Transcribir la grabación completa» para hacerlo cuando quieras. Sin motor remoto, la app avisa que el dictado en vivo puede omitir frases.
+
+v26 — Inicio de funciones sin libro + micrófono con un solo permiso
+- Ícono 🧭 (barra y pantalla de biblioteca): Transcripción IA, Biblioteca, IA externa, Traductor y «Trabajar con un texto» (pegas texto → se abre como documento con Centro de Estudios, Asesor, resúmenes, Alta Redacción, voz). También puedes abrir una transcripción como documento.
+- Micrófono: un solo flujo reutilizado en toda la sesión (no vuelve a preguntar al grabar de nuevo); botón «Soltar micrófono». Si abres index.html como archivo o http sin https, Chrome pide permiso en cada reinicio del dictado en vivo: ahí el dictado en vivo queda DESACTIVADO por defecto (la app graba el audio completo y lo transcribes con Gemini/OpenAI). Para que el permiso se recuerde siempre: aloja en https (Netlify/GitHub Pages) o instala la app.
+
+v27 — Historietas, plantillas con imágenes, libros grandes
+- Quitados los íconos 🧭 y 🎙 de la barra y de la biblioteca.
+- Texto con letras separadas ("p r o p o r c i o n a r") en PDFs: se reconstruye al analizar (con el vocabulario del propio libro); organizadores y descargas ya salen con las palabras unidas. El visor del libro no cambia.
+- Libros de 600–1000 págs.: índice de páginas en una sola pasada, memorias de cálculo, preparación por tandas con barra de avance y aviso «Analizando N páginas…» (la pantalla no se bloquea).
+- Nuevos organizadores con huecos para imágenes (desde el dispositivo o Wikimedia Commons con Internet): Mapa en nubes, Conceptual con conectores, Infografía oscura, Infografía cuaderno, Infografía cartel, Línea de tiempo, Mapa radial. Los huecos vacíos no salen en las descargas.
+- Centro de Estudios → 🦸 Historietas: área (matemática, comunicación, filosofía, psicología, física, química, biología, historia, economía, otra), tema con buscador (libro + Wikipedia con Internet), modo teoría / ejemplos / resolver problema, 6–12 viñetas; guion con IA externa si hay clave, o local con frases del libro (con página). Editable; PDF/Word/PNG; se guarda.
+
+=== v28 ===
+· Formatos de lectura: PDF, Word (.docx), EPUB, TXT, MD, HTML, RTF, ODT y FB2. La mano, el resaltado y la voz funcionan igual en todos.
+· .doc antiguo, .mobi/.azw (Kindle), .djvu, .pages: no se pueden leer; la app avisa cómo convertirlos (EPUB o PDF con Calibre / Word).
+· Mano: mide en el DOM las líneas visuales reales (sin contar palabras) y llega al final real de cada línea antes de bajar; se recalcula con zoom, giro y cambio de tamaño.
+· PDF: la posición de cada palabra usa el ancho real de las letras (texto justificado incluido).
+· Organizadores: los nodos se miden con la tipografía real; las palabras nunca se parten, el nodo crece.
+· v28b: la mano arranca en la PRIMERA letra de cada línea y, al terminar, acelera hasta la ÚLTIMA letra antes de bajar (con o sin voz).
+· v28c: la mano avanza a velocidad constante (px/s = ancho medio real de palabra × PPM / 60), igual con o sin zoom, con o sin voz, y no se acelera al final de la línea.
+
+=== v29 ===
+· Mano: no desaparece al pausar; un clic en cualquier palabra la lleva (y la lectura) ahí; velocidad constante según el PPM. El panel de mano/color se cierra al elegir y ya no tapa la lectura.
+· Organizadores e infografías: texto limpio (sin códigos/marcas, sin espacios dobles ni huecos al escribir; Enter = salto simple).
+· IA gratuita SIN clave (Llama/Mistral vía Pollinations) por defecto; también Groq (Llama 3.3) y OpenRouter con clave gratis. Es un servicio de terceros: puede ir lento o limitar el uso; si falla, la app usa su análisis local.
+· Mapa en nubes y Conceptual con conectores (y demás plantillas con imágenes): botón «🎨 Crear imágenes con IA» (automático al elaborar). Prompts de imagen según el resumen; si falla, busca en Wikimedia Commons; si no hay Internet, pones la imagen tú.
+· ALTA REDACCIÓN estilo Word: subrayado ondulado en vivo (rojo = ortografía/puntuación/concordancia, azul = estilo), toca la palabra para ver la sugerencia (Corregir/Ignorar/Siguiente); iconos 🔤 ⏭🔤 ✔🔤, 🤖 Corrección IA y 📤 Enviar corrección final (reglas + IA + informe).
+· 🔁 Repetición espaciada (dentro de Tarjetas y preguntas de posgrado): tarjetas del libro / de tus preguntas de posgrado / de tus errores de cuestionario / manuales; respondes en un cuadro, se evalúa (local + IA) con lo correcto y lo mejorable; repaso programado SM-2 (Otra vez/Difícil/Bien/Fácil), lo fallado reaparece en la sesión, pronóstico de 7 días y retención estimada.
+
+=== v30 ===
+· Preguntas por NIVEL: Primaria, Secundaria, Preparatoria/Academia, Universitario y Posgrado (Especialización, Maestría, Doctorado) con 10 tipos (descriptiva, argumentativa, inferencial, analítica, crítica, comparativa, de aplicación, hipotética, de síntesis, interpretativa). Lenguaje, longitud exigida y rúbrica según el nivel.
+· ❓ Cuestionario: elige nivel y formato. Opción múltiple (motor local o IA con los pasajes del libro) o RESPUESTA ABIERTA: ventana para escribir, enviar, revisión con observaciones, segundo intento y respuesta del autor.
+· 🔁 Repetición espaciada: también por nivel y tipo; llevar errores del cuestionario a repetición espaciada.
+· Íconos repetidos eliminados: caja Leitner (la reemplaza la repetición espaciada), ícono duplicado de repetición espaciada en el Centro, ícono 🗣 compartido entre «Lector de voz» y «Debate» (ahora 🎭). La tarjeta «Análisis de este libro» se cierra sola.
